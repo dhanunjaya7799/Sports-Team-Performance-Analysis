@@ -1,0 +1,11 @@
+MatchID,Date,Team1,Team2,Team1_Score,Team2_Score,Winner,Venue,Tournament
+1,2025-01-15,Red Hawks,Blue Warriors,3,2,Red Hawks,Stadium A,Championship League
+2,2025-01-18,Green Giants,Yellow Knights,1,1,Draw,Stadium B,Championship League
+3,2025-01-20,Red Hawks,Green Giants,2,4,Green Giants,Stadium A,Championship League
+4,2025-01-22,Blue Warriors,Yellow Knights,0,3,Yellow Knights,Stadium C,Championship League
+5,2025-01-25,Red Hawks,Yellow Knights,2,2,Draw,Stadium A,Championship League
+6,2025-01-28,Blue Warriors,Green Giants,1,2,Green Giants,Stadium B,Championship League
+7,2025-02-01,Red Hawks,Blue Warriors,1,0,Red Hawks,Stadium A,Championship League
+8,2025-02-05,Green Giants,Yellow Knights,2,2,Draw,Stadium B,Championship League
+9,2025-02-08,Blue Warriors,Yellow Knights,1,1,Draw,Stadium C,Championship League
+10,2025-02-10,Red Hawks,Green Giants,3,3,Draw,Stadium A,Championship League
